@@ -96,6 +96,21 @@ Gateway TCP para comandos A1 (validação de criptograma EMV) com PKCS#11 direto
 | Execução | serviço Windows com `instalar_servico.bat`; configuração em `appsettings.json` (modelo incluso) |
 <!-- END ecoscard-hsm-gateway-worker -->
 
+<!-- BEGIN ecoscard-tke-p11-desktop -->
+### Ecoscard TKE P11
+
+Terminal Key Entry: cerimônia de chaves, importação e exportação por chave de transporte, blocos TR-31 e requisições de certificado EMV, com o HSM via PKCS#11.
+
+| Item | Valor |
+| --- | --- |
+| Nome técnico | `ecoscard-tke-p11-desktop` (antes `EcosDTP_TKE_NetCore`) |
+| Versão atual | [20.26.12.1](../../releases/tag/ecoscard-tke-p11-desktop-20.26.12.1) — 01/12/2026 |
+| Download | [`ecoscard-tke-p11-desktop-20.26.12.1-win-x64.zip`](../../releases/download/ecoscard-tke-p11-desktop-20.26.12.1/ecoscard-tke-p11-desktop-20.26.12.1-win-x64.zip) |
+| SHA-256 | `9aca6ef2f7b3100a2967d18d19f1d62fc3f1f37e34064aef8e9aae4c85117141` |
+| Plataforma | Windows x64 (self-contained, .NET 10, não exige .NET instalado); requer OpenSSL 3 x64 e a biblioteca PKCS#11 do HSM |
+| Execução | `EcosDTP_TKE_NetCore.exe`; menu escolhido em `EcosDTP_TKE_NetCore.dll.config`; biblioteca PKCS#11, slot e PIN na tela de login |
+<!-- END ecoscard-tke-p11-desktop -->
+
 ## Treinamento
 
 <!-- BEGIN treinamento -->
