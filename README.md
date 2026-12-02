@@ -104,10 +104,10 @@ Terminal Key Entry: cerimônia de chaves, importação e exportação por chave 
 | Item | Valor |
 | --- | --- |
 | Nome técnico | `ecoscard-tke-p11-desktop` (antes `EcosDTP_TKE_NetCore`) |
-| Versão atual | [20.26.12.1](../../releases/tag/ecoscard-tke-p11-desktop-20.26.12.1) — 01/12/2026 |
-| Download | [`ecoscard-tke-p11-desktop-20.26.12.1-win-x64.zip`](../../releases/download/ecoscard-tke-p11-desktop-20.26.12.1/ecoscard-tke-p11-desktop-20.26.12.1-win-x64.zip) |
-| SHA-256 | `9aca6ef2f7b3100a2967d18d19f1d62fc3f1f37e34064aef8e9aae4c85117141` |
-| Plataforma | Windows x64 (self-contained, .NET 10, não exige .NET instalado); requer OpenSSL 3 x64 e a biblioteca PKCS#11 do HSM |
+| Versão atual | [20.26.12.2](../../releases/tag/ecoscard-tke-p11-desktop-20.26.12.2) — 02/12/2026 |
+| Download | [`ecoscard-tke-p11-desktop-20.26.12.2-win-x64.zip`](../../releases/download/ecoscard-tke-p11-desktop-20.26.12.2/ecoscard-tke-p11-desktop-20.26.12.2-win-x64.zip) |
+| SHA-256 | `b31d8ea411f236cdcfafc27ba596fd15f55d602b77ecfdcf609c48e4008092cc` |
+| Plataforma | Windows x64 (self-contained, .NET 10, não exige .NET instalado); inclui o OpenSSL 3 x64 (`libcrypto-3-x64.dll`); requer a biblioteca PKCS#11 do HSM |
 | Execução | `EcosDTP_TKE_NetCore.exe`; menu escolhido em `EcosDTP_TKE_NetCore.dll.config`; biblioteca PKCS#11, slot e PIN na tela de login |
 <!-- END ecoscard-tke-p11-desktop -->
 
