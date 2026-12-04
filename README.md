@@ -29,9 +29,9 @@ Serviço de processamento em lote do DataPrep (Worker Service com HSM PKCS#11/KM
 | Item | Valor |
 | --- | --- |
 | Nome técnico | `ecoscard-dataprep-batch-worker` (antes `EcosDataPrepNetCore`) |
-| Versão atual | [20.26.12.1-r2](../../releases/tag/ecoscard-dataprep-batch-worker-20.26.12.1-r2) — 01/12/2026 |
-| Download | [`ecoscard-dataprep-batch-worker-20.26.12.1-r2-win-x64.zip`](../../releases/download/ecoscard-dataprep-batch-worker-20.26.12.1-r2/ecoscard-dataprep-batch-worker-20.26.12.1-r2-win-x64.zip) |
-| SHA-256 | `e04cc28ee6d26d58bb87928ed8b3d89c010d294750fb90418270b2f44cf8b6a8` |
+| Versão atual | [20.26.12.3](../../releases/tag/ecoscard-dataprep-batch-worker-20.26.12.3) — 03/12/2026 |
+| Download | [`ecoscard-dataprep-batch-worker-20.26.12.3-win-x64.zip`](../../releases/download/ecoscard-dataprep-batch-worker-20.26.12.3/ecoscard-dataprep-batch-worker-20.26.12.3-win-x64.zip) |
+| SHA-256 | `c4905278b8c26bbe00fc570455e207076df70f41313df03ce9d4fca592c1ac3f` |
 | Plataforma | Windows x64 (self-contained, .NET 10, não exige .NET instalado); Docker `suporte472/ecoscard-dataprep-batch-worker` |
 | Execução | extrair em `C:\EcosDataPrepNetCore\bin`; serviço Windows com `windows-service.ps1` (no pacote); credenciais por variável de ambiente |
 <!-- END ecoscard-dataprep-batch-worker -->
