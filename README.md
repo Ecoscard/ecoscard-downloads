@@ -151,6 +151,15 @@ Consulta da trilha de auditoria, filtros por usuário e período, detalhes dos e
 - [Vídeo de treinamento (MP4, 4 min 56 s)](../../releases/download/ecoscard-rcl-audit-treinamento-20.26.11.25/ecoscard-rcl-audit-treinamento-20.26.11.25.mp4)
 - [Legendas (SRT)](../../releases/download/ecoscard-rcl-audit-treinamento-20.26.11.25/ecoscard-rcl-audit-treinamento-20.26.11.25.srt)
 - [Release 20.26.11.25 com os SHA-256](../../releases/tag/ecoscard-rcl-audit-treinamento-20.26.11.25)
+
+### PIX e SPB P11
+
+Geração de CSR, importação e consulta de certificados PIX e SPB, validade, avisos de vencimento e participantes do STR.
+
+- [Manual de referência (PDF, 32 páginas)](../../releases/download/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16/ecoscard-rcl-pixspb-p11-manual-20.26.12.16.pdf)
+- [Vídeo de treinamento (MP4, 9 min 03 s)](../../releases/download/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16.mp4)
+- [Legendas (SRT)](../../releases/download/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16.srt)
+- [Release 20.26.12.16 com os SHA-256](../../releases/tag/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16)
 <!-- END treinamento -->
 
 ## Como instalar
