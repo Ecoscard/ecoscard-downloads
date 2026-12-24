@@ -160,6 +160,15 @@ Geração de CSR, importação e consulta de certificados PIX e SPB, validade, a
 - [Vídeo de treinamento (MP4, 9 min 03 s)](../../releases/download/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16.mp4)
 - [Legendas (SRT)](../../releases/download/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16.srt)
 - [Release 20.26.12.16 com os SHA-256](../../releases/tag/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16)
+
+### PIX e SPB KMIP
+
+Geração de CSR, importação de certificados PIX e SPB em PFX, consulta, validade, avisos de vencimento e participantes do STR.
+
+- [Manual de referência (PDF, 33 páginas)](../../releases/download/ecoscard-rcl-pixspb-kmip-treinamento-20.26.12.24/ecoscard-rcl-pixspb-kmip-manual-20.26.12.24.pdf)
+- [Vídeo de treinamento (MP4, 9 min 20 s)](../../releases/download/ecoscard-rcl-pixspb-kmip-treinamento-20.26.12.24/ecoscard-rcl-pixspb-kmip-treinamento-20.26.12.24.mp4)
+- [Legendas (SRT)](../../releases/download/ecoscard-rcl-pixspb-kmip-treinamento-20.26.12.24/ecoscard-rcl-pixspb-kmip-treinamento-20.26.12.24.srt)
+- [Release 20.26.12.24 com os SHA-256](../../releases/tag/ecoscard-rcl-pixspb-kmip-treinamento-20.26.12.24)
 <!-- END treinamento -->
 
 ## Como instalar
