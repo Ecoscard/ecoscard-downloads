@@ -1,15 +1,54 @@
+<a href="https://ecoscard.github.io/ecoscard-hub-web/"><img src="assets/produtos/ecoscard.svg" width="276" alt="Ecoscard"></a>
+
 # Downloads oficiais Ecoscard
 
 [**Abrir hub.ecoscard**](https://ecoscard.github.io/ecoscard-hub-web/) · [Aplicações](#aplicações-disponíveis) · [Treinamentos](#treinamento) · [Como instalar](#como-instalar)
 
-Pacotes compilados das aplicações Ecoscard para clientes e ambientes autorizados. Cada aplicação é publicada em [Releases](../../releases); este README mostra a versão atual de cada uma.
-
-> Este repositório se chamava `Ecoscard-Dowloads` até 20/11/2026. Os links antigos são redirecionados pelo GitHub, mas use o endereço novo: `https://github.com/Ecoscard/ecoscard-downloads`.
+Pacotes compilados para clientes e ambientes autorizados. Selecione um produto para acessar o ZIP, conferir o SHA-256 e consultar as instruções de instalação. As versões anteriores estão em [Releases](../../releases).
 
 ## Aplicações disponíveis
 
+<table>
+  <tr>
+    <td align="center" width="400"><a href="#ecoscard-dashboard-p11"><img src="assets/produtos/cryptoserver-p11.png" width="54" height="54" alt=""><br><strong>Dashboard P11</strong></a></td>
+    <td align="center" width="400"><a href="#ecoscard-dataprep-multos-privatesmart-config"><img src="assets/produtos/dataprep-multos.svg" width="54" height="54" alt=""><br><strong>DataPrep MULTOS</strong></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="400"><a href="#ecoscard-tke-p11"><img src="assets/produtos/tke-p11.svg" width="54" height="54" alt=""><br><strong>TKE P11</strong></a></td>
+    <td align="center" width="400"><a href="#ecoscard-dataprep-batch-worker"><img src="assets/produtos/dataprep-batch.svg" width="54" height="54" alt=""><br><strong>DataPrep Batch</strong></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="400"><a href="#ecoscard-hsm-gateway-worker"><img src="assets/produtos/hsm-gateway.svg" width="54" height="54" alt=""><br><strong>HSM Gateway</strong></a></td>
+    <td align="center" width="400"><a href="#ecoscard-dataprep-client"><img src="assets/produtos/dataprep-client.svg" width="54" height="54" alt=""><br><strong>DataPrep Client</strong></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="400"><a href="#ecoscard-cardanalyzer-emv"><img src="assets/produtos/cardanalyzer-emv.svg" width="54" height="54" alt=""><br><strong>CardAnalyzer EMV</strong></a></td>
+    <td align="center" width="400"><a href="#ecoscard-dataprep-configeditor"><img src="assets/produtos/dataprep-editor.svg" width="54" height="54" alt=""><br><strong>DataPrep Editor</strong></a></td>
+  </tr>
+</table>
+
+<!-- BEGIN ecoscard-dashboard-p11-web -->
+### Ecoscard Dashboard P11
+
+<a href="../../releases/tag/ecoscard-dashboard-p11-web-20.27.1.2"><img align="right" src="assets/produtos/cryptoserver-p11.png" width="64" height="64" alt="Abrir a versão de Dashboard P11"></a>
+
+Dashboard P11, Ecoscard Login e CryptoServer P11 para execução local. Inclui o instalador do SQL Server Express LocalDB, o SoftHSM2 para laboratório e o guia de primeiro acesso.
+
+| Item | Valor |
+| --- | --- |
+| Nome técnico | `ecoscard-dashboard-p11-web` |
+| Versão atual | [20.27.1.2](../../releases/tag/ecoscard-dashboard-p11-web-20.27.1.2) — 02/01/2027 |
+| Download | [`ecoscard-dashboard-p11-web-20.27.1.2-win-x64.zip`](../../releases/download/ecoscard-dashboard-p11-web-20.27.1.2/ecoscard-dashboard-p11-web-20.27.1.2-win-x64.zip) |
+| SHA-256 | [`69246ce547891ad286dc2b9117382dd2fe520a62fea4a9ed5260d18005114b4a`](../../releases/download/ecoscard-dashboard-p11-web-20.27.1.2/ecoscard-dashboard-p11-web-20.27.1.2-win-x64.zip.sha256) |
+| Plataforma | Windows x64, .NET 10.0.16 autocontido |
+| Execução | Extraia o ZIP e abra `Iniciar.bat`. O portal abre em `http://127.0.0.1:18124`. Defina as senhas e o PIN no primeiro uso. |
+| HSM externo | Use `Iniciar-com-HSM.bat` com a DLL PKCS#11 x64 do fabricante, o slot e o PIN. Consulte `LEIA-ME.html`. |
+<!-- END ecoscard-dashboard-p11-web -->
+
 <!-- BEGIN ecoscard-dataprep-multos-privatesmart-config -->
 ### Ecoscard DataPrep MULTOS PrivateSmart Config
+
+<a href="../../releases/tag/ecoscard-dataprep-multos-privatesmart-config-20.26.11.24"><img align="right" src="assets/produtos/dataprep-multos.svg" width="64" height="64" alt="Abrir a versão de DataPrep MULTOS"></a>
 
 Aplicação web para gerar as configurações DataPrep MULTOS PrivateSmart (RegistryDetail, Template Private, PaymentKeys, ALT/ALR/DAT), os componentes de chaves TDES e os PDFs da cerimônia de chaves.
 
@@ -26,6 +65,8 @@ Aplicação web para gerar as configurações DataPrep MULTOS PrivateSmart (Regi
 <!-- BEGIN ecoscard-dataprep-batch-worker -->
 ### Ecoscard DataPrep Batch Worker
 
+<a href="../../releases/tag/ecoscard-dataprep-batch-worker-20.26.12.3"><img align="right" src="assets/produtos/dataprep-batch.svg" width="64" height="64" alt="Abrir a versão de DataPrep Batch"></a>
+
 Serviço de processamento em lote do DataPrep (Worker Service com HSM PKCS#11/KMIP, RabbitMQ e Serilog).
 
 | Item | Valor |
@@ -40,6 +81,8 @@ Serviço de processamento em lote do DataPrep (Worker Service com HSM PKCS#11/KM
 
 <!-- BEGIN ecoscard-dataprep-client-worker -->
 ### Ecoscard DataPrep Client
+
+<a href="../../releases/tag/ecoscard-dataprep-client-worker-20.26.11.21-r2"><img align="right" src="assets/produtos/dataprep-client.svg" width="64" height="64" alt="Abrir a versão de DataPrep Client"></a>
 
 Cliente DataPrep que envia arquivos de embossing à API DataPrep e grava os arquivos de personalização. Roda em modo console (um arquivo) ou worker (monitora uma pasta, também como serviço Windows).
 
@@ -56,6 +99,8 @@ Cliente DataPrep que envia arquivos de embossing à API DataPrep e grava os arqu
 <!-- BEGIN ecoscard-dataprep-configeditor-web -->
 ### Ecoscard DataPrep ConfigEditor
 
+<a href="../../releases/tag/ecoscard-dataprep-configeditor-web-20.26.11.19-r5"><img align="right" src="assets/produtos/dataprep-editor.svg" width="64" height="64" alt="Abrir a versão de DataPrep Editor"></a>
+
 Editor web das configurações do DataPrep (Bootstrap, ProjectProcessing e projetos da API), com validação, diagrama 3D, prévia de payloads e extração de ALU MULTOS.
 
 | Item | Valor |
@@ -70,6 +115,8 @@ Editor web das configurações do DataPrep (Bootstrap, ProjectProcessing e proje
 
 <!-- BEGIN ecoscard-cardanalyzer-emv-desktop -->
 ### Ecoscard CardAnalyzer EMV
+
+<a href="../../releases/tag/ecoscard-cardanalyzer-emv-desktop-20.26.11.20"><img align="right" src="assets/produtos/cardanalyzer-emv.svg" width="64" height="64" alt="Abrir a versão de CardAnalyzer EMV"></a>
 
 Analisador de cartões EMV: simulador de terminal PC/SC (contato e sem contato), validação de ARQC/ARPC e ODA, scripts de emissor e laudos em PDF e Word.
 
@@ -86,6 +133,8 @@ Analisador de cartões EMV: simulador de terminal PC/SC (contato e sem contato),
 <!-- BEGIN ecoscard-hsm-gateway-worker -->
 ### Ecoscard HSM Gateway Worker
 
+<a href="../../releases/tag/ecoscard-hsm-gateway-worker-20.26.11.21"><img align="right" src="assets/produtos/hsm-gateway.svg" width="64" height="64" alt="Abrir a versão de HSM Gateway"></a>
+
 Gateway TCP para comandos A1 (validação de criptograma EMV) com PKCS#11 direto no HSM. Roda como serviço Windows ou container Docker (`suporte472/ecoscard-hsm-gateway-worker`).
 
 | Item | Valor |
@@ -100,6 +149,8 @@ Gateway TCP para comandos A1 (validação de criptograma EMV) com PKCS#11 direto
 
 <!-- BEGIN ecoscard-tke-p11-desktop -->
 ### Ecoscard TKE P11
+
+<a href="../../releases/tag/ecoscard-tke-p11-desktop-20.26.12.2"><img align="right" src="assets/produtos/tke-p11.svg" width="64" height="64" alt="Abrir a versão de TKE P11"></a>
 
 Terminal Key Entry: cerimônia de chaves, importação e exportação por chave de transporte, blocos TR-31 e requisições de certificado EMV, com o HSM via PKCS#11.
 
@@ -220,6 +271,8 @@ Importe o PFX, acompanhe a validade e registre a troca de certificados PIX e SPB
 4. Siga as notas da release para configurar e executar a aplicação.
 
 ## Versões
+
+> Este repositório se chamava `Ecoscard-Dowloads` até 20/11/2026. Os links antigos são redirecionados pelo GitHub, mas use o endereço novo: `https://github.com/Ecoscard/ecoscard-downloads`.
 
 As versões seguem a data do build no formato `YY.YY.M.D`: `20.26.11.19` corresponde a 19/11/2026. Uma segunda publicação no mesmo dia recebe o sufixo `-r2`. Releases a partir de 19/11/2026 usam a tag `<nome-técnico>-<versão>`, por exemplo `ecoscard-dataprep-multos-privatesmart-config-20.26.11.19`. Versões publicadas não são substituídas.
 
