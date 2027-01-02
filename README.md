@@ -9,7 +9,7 @@ Escolha um produto para baixar o pacote, conferir o SHA-256 e consultar as instr
 ## Aplicações para Windows x64
 
 <p align="center">
-  <a href="https://ecoscard.github.io/ecoscard-downloads/#dashboard-p11"><img src="assets/cards/dashboard-p11.png" width="400" alt="Dashboard P11 · Versão 20.27.1.2 · Windows x64"></a>
+  <a href="https://ecoscard.github.io/ecoscard-downloads/#dashboard-p11"><img src="assets/cards/dashboard-p11.png" width="400" alt="Dashboard P11 · Versão 20.27.1.2-r1 · Windows x64"></a>
   <a href="https://ecoscard.github.io/ecoscard-downloads/#dataprep-multos"><img src="assets/cards/dataprep-multos.png" width="400" alt="DataPrep MULTOS · Versão 20.26.11.24 · Windows x64"></a>
   <a href="https://ecoscard.github.io/ecoscard-downloads/#hsm-gateway"><img src="assets/cards/hsm-gateway.png" width="400" alt="HSM Gateway · Versão 20.26.11.21 · Windows x64"></a>
   <a href="https://ecoscard.github.io/ecoscard-downloads/#tke-p11"><img src="assets/cards/tke-p11.png" width="400" alt="TKE P11 · Versão 20.26.12.2 · Windows x64"></a>
@@ -29,18 +29,18 @@ Pacotes para clientes e ambientes autorizados. As versões anteriores estão em 
 <!-- BEGIN ecoscard-dashboard-p11-web -->
 ### Ecoscard Dashboard P11
 
-<a href="../../releases/tag/ecoscard-dashboard-p11-web-20.27.1.2"><img align="right" src="assets/produtos/cryptoserver-p11.png" width="64" height="64" alt="Abrir a versão de Dashboard P11"></a>
+<a href="../../releases/tag/ecoscard-dashboard-p11-web-20.27.1.2-r1"><img align="right" src="assets/produtos/cryptoserver-p11.png" width="64" height="64" alt="Abrir a versão de Dashboard P11"></a>
 
-Dashboard P11, Ecoscard Login e CryptoServer P11 para execução local. Inclui o instalador do SQL Server Express LocalDB, o SoftHSM2 para laboratório e o guia de primeiro acesso.
+Dashboard P11, Ecoscard Login e CryptoServer P11 para execução local. Inclui os instaladores do Microsoft Visual C++ x64 e do SQL Server Express LocalDB 2022, o SoftHSM2 para laboratório e o guia de primeiro acesso.
 
 | Item | Valor |
 | --- | --- |
 | Nome técnico | `ecoscard-dashboard-p11-web` |
-| Versão atual | [20.27.1.2](../../releases/tag/ecoscard-dashboard-p11-web-20.27.1.2) — 02/01/2027 |
-| Download | [`ecoscard-dashboard-p11-web-20.27.1.2-win-x64.zip`](../../releases/download/ecoscard-dashboard-p11-web-20.27.1.2/ecoscard-dashboard-p11-web-20.27.1.2-win-x64.zip) |
-| SHA-256 | [`69246ce547891ad286dc2b9117382dd2fe520a62fea4a9ed5260d18005114b4a`](../../releases/download/ecoscard-dashboard-p11-web-20.27.1.2/ecoscard-dashboard-p11-web-20.27.1.2-win-x64.zip.sha256) |
-| Plataforma | Windows x64, .NET 10.0.16 autocontido |
-| Execução | Extraia o ZIP e abra `Iniciar.bat`. O portal abre em `http://127.0.0.1:18124`. Defina as senhas e o PIN no primeiro uso. |
+| Versão atual | [20.27.1.2-r1](../../releases/tag/ecoscard-dashboard-p11-web-20.27.1.2-r1) — 02/01/2027 |
+| Download | [`ecoscard-dashboard-p11-web-20.27.1.2-r1-win-x64.zip`](../../releases/download/ecoscard-dashboard-p11-web-20.27.1.2-r1/ecoscard-dashboard-p11-web-20.27.1.2-r1-win-x64.zip) |
+| SHA-256 | [`b00e7052415a16dbbb6c19a7c584e5201694da9f63a85cdefa59eea819380899`](../../releases/download/ecoscard-dashboard-p11-web-20.27.1.2-r1/ecoscard-dashboard-p11-web-20.27.1.2-r1-win-x64.zip.sha256) |
+| Plataforma | Windows x64 atualizado, .NET 10.0.16 autocontido |
+| Execução | Extraia o ZIP e abra `Iniciar.bat`. Conclua os assistentes da Microsoft se forem exibidos. O portal abre em `http://127.0.0.1:18124`. Defina as senhas e o PIN no primeiro uso. |
 | HSM externo | Use `Iniciar-com-HSM.bat` com a DLL PKCS#11 x64 do fabricante, o slot e o PIN. Consulte `LEIA-ME.html`. |
 <!-- END ecoscard-dashboard-p11-web -->
 
