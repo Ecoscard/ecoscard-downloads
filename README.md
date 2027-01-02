@@ -116,85 +116,85 @@ Terminal Key Entry: cerimônia de chaves, importação e exportação por chave 
 ## Treinamento
 
 <!-- BEGIN treinamento -->
-Manuais e vídeos dos módulos do Ecos Cloud vHSM Dashboard. Os vídeos têm legendas, sem narração, e usam dados fictícios. Pratique em ambiente de homologação.
+Manuais e vídeos do Ecos Cloud vHSM Dashboard, edição **20.27.1.1**. As aulas têm legendas em português e usam dados fictícios, sem narração. Pratique em homologação. Na capa de cada manual, selecione um tema para ir ao procedimento revisado.
 
 ### Key Lifecycle KMIP
 
 <a href="https://ecoscard.github.io/ecoscard-hub-web/#key-lifecycle-kmip"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/key-lifecycle-kmip.png" alt="Abrir treinamento de Key Lifecycle KMIP no hub"></a>
 
-Chaves simétricas e assimétricas, cerimônia de chaves, localização e gestão de chaves no vHSM.
+Conduza cerimônias virtuais e confira o UID da chave antes de exportar pelo vHSM.
 
 [**Abrir treinamento no hub ↗**](https://ecoscard.github.io/ecoscard-hub-web/#key-lifecycle-kmip)
 
-- [Manual de referência (PDF, 70 páginas)](../../releases/download/ecoscard-rcl-keylifecycle-kmip-treinamento-20.26.11.25/ecoscard-rcl-keylifecycle-kmip-manual-20.26.11.25.pdf)
-- [Vídeo de treinamento (MP4, 13 min 40 s)](../../releases/download/ecoscard-rcl-keylifecycle-kmip-treinamento-20.26.11.25/ecoscard-rcl-keylifecycle-kmip-treinamento-20.26.11.25.mp4)
-- [Legendas (SRT)](../../releases/download/ecoscard-rcl-keylifecycle-kmip-treinamento-20.26.11.25/ecoscard-rcl-keylifecycle-kmip-treinamento-20.26.11.25.srt)
-- [Release 20.26.11.25 com os SHA-256](../../releases/tag/ecoscard-rcl-keylifecycle-kmip-treinamento-20.26.11.25)
+- [Manual de referência (PDF, 73 páginas)](../../releases/download/ecoscard-rcl-keylifecycle-kmip-treinamento-20.27.1.1/ecoscard-rcl-keylifecycle-kmip-manual-20.27.1.1.pdf)
+- [Vídeo de treinamento (MP4, 13 min 44 s)](../../releases/download/ecoscard-rcl-keylifecycle-kmip-treinamento-20.27.1.1/ecoscard-rcl-keylifecycle-kmip-treinamento-20.27.1.1.mp4)
+- [Legendas (SRT)](../../releases/download/ecoscard-rcl-keylifecycle-kmip-treinamento-20.27.1.1/ecoscard-rcl-keylifecycle-kmip-treinamento-20.27.1.1.srt)
+- [Release 20.27.1.1 com os SHA-256](../../releases/tag/ecoscard-rcl-keylifecycle-kmip-treinamento-20.27.1.1)
 
 ### Ecos Company
 
 <a href="https://ecoscard.github.io/ecoscard-hub-web/#ecos-company"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/ecos-company.png" alt="Abrir treinamento de Ecos Company no hub"></a>
 
-Usuários, provedores de identidade, autenticação, políticas e Syslog.
+Encontre usuários e provedores por nome e diferencie o bloqueio por tentativas da situação cadastral.
 
 [**Abrir treinamento no hub ↗**](https://ecoscard.github.io/ecoscard-hub-web/#ecos-company)
 
-- [Manual de referência (PDF, 57 páginas)](../../releases/download/ecoscard-rcl-company-treinamento-20.26.11.25-r4/ecoscard-rcl-company-manual-20.26.11.25-r4.pdf)
-- [Vídeo de treinamento (MP4, 14 min 16 s)](../../releases/download/ecoscard-rcl-company-treinamento-20.26.11.25-r3/ecoscard-rcl-company-treinamento-20.26.11.25-r3.mp4)
-- [Legendas (SRT)](../../releases/download/ecoscard-rcl-company-treinamento-20.26.11.25-r3/ecoscard-rcl-company-treinamento-20.26.11.25-r3.srt)
-- [Release 20.26.11.25-r4 (manual) com o SHA-256](../../releases/tag/ecoscard-rcl-company-treinamento-20.26.11.25-r4) e [release 20.26.11.25-r3 (vídeo e legendas)](../../releases/tag/ecoscard-rcl-company-treinamento-20.26.11.25-r3)
+- [Manual de referência (PDF, 58 páginas)](../../releases/download/ecoscard-rcl-company-treinamento-20.27.1.1/ecoscard-rcl-company-manual-20.27.1.1.pdf)
+- [Vídeo de treinamento (MP4, 14 min 21 s)](../../releases/download/ecoscard-rcl-company-treinamento-20.27.1.1/ecoscard-rcl-company-treinamento-20.27.1.1.mp4)
+- [Legendas (SRT)](../../releases/download/ecoscard-rcl-company-treinamento-20.27.1.1/ecoscard-rcl-company-treinamento-20.27.1.1.srt)
+- [Release 20.27.1.1 com os SHA-256](../../releases/tag/ecoscard-rcl-company-treinamento-20.27.1.1)
 
 ### DataPrep
 
 <a href="https://ecoscard.github.io/ecoscard-hub-web/#dataprep"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/dataprep.png" alt="Abrir treinamento de DataPrep no hub"></a>
 
-Cadastros, templates, certificados EMV e projetos de preparação de dados.
+Revise templates e DGIs, confira certificados EMV e verifique os vínculos de projetos Batch.
 
 [**Abrir treinamento no hub ↗**](https://ecoscard.github.io/ecoscard-hub-web/#dataprep)
 
-- [Manual de referência (PDF, 239 páginas)](../../releases/download/ecoscard-rcl-dataprep-treinamento-20.26.11.25/ecoscard-rcl-dataprep-manual-20.26.11.25.pdf)
-- [Vídeo de treinamento (MP4, 35 min 30 s)](../../releases/download/ecoscard-rcl-dataprep-treinamento-20.26.11.25/ecoscard-rcl-dataprep-treinamento-20.26.11.25.mp4)
-- [Legendas (SRT)](../../releases/download/ecoscard-rcl-dataprep-treinamento-20.26.11.25/ecoscard-rcl-dataprep-treinamento-20.26.11.25.srt)
-- [Release 20.26.11.25 com os SHA-256](../../releases/tag/ecoscard-rcl-dataprep-treinamento-20.26.11.25)
+- [Manual de referência (PDF, 240 páginas)](../../releases/download/ecoscard-rcl-dataprep-treinamento-20.27.1.1/ecoscard-rcl-dataprep-manual-20.27.1.1.pdf)
+- [Vídeo de treinamento (MP4, 36 min 04 s)](../../releases/download/ecoscard-rcl-dataprep-treinamento-20.27.1.1/ecoscard-rcl-dataprep-treinamento-20.27.1.1.mp4)
+- [Legendas (SRT)](../../releases/download/ecoscard-rcl-dataprep-treinamento-20.27.1.1/ecoscard-rcl-dataprep-treinamento-20.27.1.1.srt)
+- [Release 20.27.1.1 com os SHA-256](../../releases/tag/ecoscard-rcl-dataprep-treinamento-20.27.1.1)
 
 ### Audit
 
 <a href="https://ecoscard.github.io/ecoscard-hub-web/#audit"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/audit.png" alt="Abrir treinamento de Audit no hub"></a>
 
-Consulta da trilha de auditoria, filtros por usuário e período, detalhes dos eventos e exportação do relatório.
+Filtre os eventos por usuário e período, inclua o último dia e exporte o relatório com 2FA.
 
 [**Abrir treinamento no hub ↗**](https://ecoscard.github.io/ecoscard-hub-web/#audit)
 
-- [Manual de referência (PDF, 16 páginas)](../../releases/download/ecoscard-rcl-audit-treinamento-20.26.11.25/ecoscard-rcl-audit-manual-20.26.11.25.pdf)
-- [Vídeo de treinamento (MP4, 4 min 56 s)](../../releases/download/ecoscard-rcl-audit-treinamento-20.26.11.25/ecoscard-rcl-audit-treinamento-20.26.11.25.mp4)
-- [Legendas (SRT)](../../releases/download/ecoscard-rcl-audit-treinamento-20.26.11.25/ecoscard-rcl-audit-treinamento-20.26.11.25.srt)
-- [Release 20.26.11.25 com os SHA-256](../../releases/tag/ecoscard-rcl-audit-treinamento-20.26.11.25)
+- [Manual de referência (PDF, 16 páginas)](../../releases/download/ecoscard-rcl-audit-treinamento-20.27.1.1/ecoscard-rcl-audit-manual-20.27.1.1.pdf)
+- [Vídeo de treinamento (MP4, 4 min 45 s)](../../releases/download/ecoscard-rcl-audit-treinamento-20.27.1.1/ecoscard-rcl-audit-treinamento-20.27.1.1.mp4)
+- [Legendas (SRT)](../../releases/download/ecoscard-rcl-audit-treinamento-20.27.1.1/ecoscard-rcl-audit-treinamento-20.27.1.1.srt)
+- [Release 20.27.1.1 com os SHA-256](../../releases/tag/ecoscard-rcl-audit-treinamento-20.27.1.1)
 
 ### PIX e SPB P11
 
 <a href="https://ecoscard.github.io/ecoscard-hub-web/#pix-e-spb-p11"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/pix-e-spb-p11.png" alt="Abrir treinamento de PIX e SPB P11 no hub"></a>
 
-Geração de CSR, importação e consulta de certificados PIX e SPB, validade, avisos de vencimento e participantes do STR.
+Confira o inventário no vHSM, importe DER ou PFX no PIX e acompanhe a troca de certificados.
 
 [**Abrir treinamento no hub ↗**](https://ecoscard.github.io/ecoscard-hub-web/#pix-e-spb-p11)
 
-- [Manual de referência (PDF, 32 páginas)](../../releases/download/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16/ecoscard-rcl-pixspb-p11-manual-20.26.12.16.pdf)
-- [Vídeo de treinamento (MP4, 9 min 03 s)](../../releases/download/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16.mp4)
-- [Legendas (SRT)](../../releases/download/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16.srt)
-- [Release 20.26.12.16 com os SHA-256](../../releases/tag/ecoscard-rcl-pixspb-p11-treinamento-20.26.12.16)
+- [Manual de referência (PDF, 34 páginas)](../../releases/download/ecoscard-rcl-pixspb-p11-treinamento-20.27.1.1/ecoscard-rcl-pixspb-p11-manual-20.27.1.1.pdf)
+- [Vídeo de treinamento (MP4, 9 min 52 s)](../../releases/download/ecoscard-rcl-pixspb-p11-treinamento-20.27.1.1/ecoscard-rcl-pixspb-p11-treinamento-20.27.1.1.mp4)
+- [Legendas (SRT)](../../releases/download/ecoscard-rcl-pixspb-p11-treinamento-20.27.1.1/ecoscard-rcl-pixspb-p11-treinamento-20.27.1.1.srt)
+- [Release 20.27.1.1 com os SHA-256](../../releases/tag/ecoscard-rcl-pixspb-p11-treinamento-20.27.1.1)
 
 ### PIX e SPB KMIP
 
 <a href="https://ecoscard.github.io/ecoscard-hub-web/#pix-e-spb-kmip"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/pix-e-spb-kmip.png" alt="Abrir treinamento de PIX e SPB KMIP no hub"></a>
 
-Geração de CSR, importação de certificados PIX e SPB em PFX, consulta, validade, avisos de vencimento e participantes do STR.
+Importe o PFX, acompanhe a validade e registre a troca de certificados PIX e SPB.
 
 [**Abrir treinamento no hub ↗**](https://ecoscard.github.io/ecoscard-hub-web/#pix-e-spb-kmip)
 
-- [Manual de referência (PDF, 33 páginas)](../../releases/download/ecoscard-rcl-pixspb-kmip-treinamento-20.26.12.25/ecoscard-rcl-pixspb-kmip-manual-20.26.12.25.pdf)
-- [Vídeo de treinamento (MP4, 9 min 27 s)](../../releases/download/ecoscard-rcl-pixspb-kmip-treinamento-20.26.12.25/ecoscard-rcl-pixspb-kmip-treinamento-20.26.12.25.mp4)
-- [Legendas (SRT)](../../releases/download/ecoscard-rcl-pixspb-kmip-treinamento-20.26.12.25/ecoscard-rcl-pixspb-kmip-treinamento-20.26.12.25.srt)
-- [Release 20.26.12.25 com os SHA-256](../../releases/tag/ecoscard-rcl-pixspb-kmip-treinamento-20.26.12.25)
+- [Manual de referência (PDF, 35 páginas)](../../releases/download/ecoscard-rcl-pixspb-kmip-treinamento-20.27.1.1/ecoscard-rcl-pixspb-kmip-manual-20.27.1.1.pdf)
+- [Vídeo de treinamento (MP4, 10 min 11 s)](../../releases/download/ecoscard-rcl-pixspb-kmip-treinamento-20.27.1.1/ecoscard-rcl-pixspb-kmip-treinamento-20.27.1.1.mp4)
+- [Legendas (SRT)](../../releases/download/ecoscard-rcl-pixspb-kmip-treinamento-20.27.1.1/ecoscard-rcl-pixspb-kmip-treinamento-20.27.1.1.srt)
+- [Release 20.27.1.1 com os SHA-256](../../releases/tag/ecoscard-rcl-pixspb-kmip-treinamento-20.27.1.1)
 <!-- END treinamento -->
 
 ## Como instalar
