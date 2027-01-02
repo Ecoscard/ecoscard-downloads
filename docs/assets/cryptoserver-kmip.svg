@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img">
+<title>CryptoServer KMIP</title>
+<defs>
+<linearGradient id="rim" x1="0" y1="0" x2="0.45" y2="1">
+<stop offset="0.0%" stop-color="#ffffffee"/>
+<stop offset="33.3%" stop-color="#ffffff77"/>
+<stop offset="66.7%" stop-color="#ffffff22"/>
+<stop offset="100.0%" stop-color="#ffffff77"/>
+</linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0.85">
+<stop offset="0.0%" stop-color="#ffffffa8"/>
+<stop offset="50.0%" stop-color="#ffffff0a"/>
+<stop offset="100.0%" stop-color="#ffffff40"/>
+</linearGradient>
+<filter id="depth" x="-50%" y="-50%" width="200%" height="210%" color-interpolation-filters="sRGB">
+<feDropShadow dx="1" dy="4" stdDeviation="3.7" flood-color="#060938" flood-opacity=".32"/>
+</filter>
+<linearGradient id="core" x1="0" y1="0" x2="0.8" y2="1">
+<stop offset="0.0%" stop-color="#c4ffff"/>
+<stop offset="33.3%" stop-color="#55d8ff"/>
+<stop offset="66.7%" stop-color="#267aff"/>
+<stop offset="100.0%" stop-color="#1624cb"/>
+</linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="0.8" y2="1">
+<stop offset="0.0%" stop-color="#83edff"/>
+<stop offset="33.3%" stop-color="#3693fe"/>
+<stop offset="66.7%" stop-color="#2631db"/>
+<stop offset="100.0%" stop-color="#210770"/>
+</linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="0.8" y2="1">
+<stop offset="0.0%" stop-color="#ac88ff"/>
+<stop offset="50.0%" stop-color="#486fff"/>
+<stop offset="100.0%" stop-color="#2014ba"/>
+</linearGradient>
+</defs>
+<style>@media(max-width:47px){.detail{display:none}g{filter:none}}</style>
+<g filter="url(#depth)">
+<path d="M89 10L24 47Q18 50 18 59V132Q18 139 24 143L89 181V144L52 122V70L89 48Z" fill="url(#a)" stroke="url(#rim)" stroke-width="1.6" stroke-linejoin="round"/>
+<g transform="rotate(180 96 96)" >
+<path d="M89 10L24 47Q18 50 18 59V132Q18 139 24 143L89 181V144L52 122V70L89 48Z" fill="url(#b)" stroke="url(#rim)" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+<path d="M96 62L126 79V113L96 130L66 113V79Z" fill="url(#core)" stroke="url(#rim)" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M66 79L96 96L126 79L96 62Z" fill="url(#shine)" />
+<path d="M96 96V130L66 113V79Z" fill="url(#shine)" />
+</g>
+</svg>

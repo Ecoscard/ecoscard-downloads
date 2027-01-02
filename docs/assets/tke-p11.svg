@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img">
+  <title>TKE P11</title>
+  <defs>
+    <linearGradient id="face" x1=".2" y1="0" x2=".62" y2="1">
+      <stop stop-color="#abfffd"/><stop offset=".28" stop-color="#29e2e4"/>
+      <stop offset=".6" stop-color="#00aacd"/><stop offset="1" stop-color="#0753c9"/>
+    </linearGradient>
+    <linearGradient id="right" x1=".4" y1="0" x2=".7" y2="1">
+      <stop stop-color="#7cdfff"/><stop offset=".3" stop-color="#3195fd"/>
+      <stop offset=".72" stop-color="#3448f1"/><stop offset="1" stop-color="#4516bb"/>
+    </linearGradient>
+    <linearGradient id="edge" x1=".12" x2=".9" y2=".92">
+      <stop stop-color="#fff"/><stop offset=".51" stop-color="#c1ffff" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#fafaff" stop-opacity=".82"/>
+    </linearGradient>
+    <linearGradient id="glow" x1=".3" x2=".5" y2="1">
+      <stop stop-color="#fff" stop-opacity=".6"/><stop offset=".88" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1=".1" x2=".9" y2=".82">
+      <stop stop-color="#fffad1"/><stop offset=".29" stop-color="#ffe76d"/>
+      <stop offset=".69" stop-color="#ffaf12"/><stop offset="1" stop-color="#fc6616"/>
+    </linearGradient>
+    <filter id="shadow" x="-45%" y="-45%" width="210%" height="220%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="1" dy="4" stdDeviation="3.6" flood-color="#080853" flood-opacity=".35"/>
+    </filter>
+    <path id="half" d="M77 16H54Q48 16 43 21L17 47Q12 52 12 60V112Q12 119 17 124L43 150Q48 155 54 155H77Q81 155 81 150V139H65Q61 139 63 134L72 104A27 27 0 0 1 78 55Q81 54 81 51V20Q81 16 77 16Z"/>
+    <path id="key" fill-rule="evenodd" d="M122 127A28 28 0 1 1 141 146L133 154H123V164H113V173H92V158ZM153 98A8 8 0 1 0 153 114 8 8 0 1 0 153 98Z"/>
+  </defs>
+  <g filter="url(#shadow)">
+    <use href="#half" y="8" fill="#17358f"/>
+    <use href="#half" fill="url(#face)" stroke="url(#edge)" stroke-width="2"/>
+    <path d="M13 93V60Q13 52 18 47L44 22Q49 17 55 17H77Q80 17 80 21V42Z" fill="url(#glow)"/>
+    <path d="M14 114 45 145Q50 150 57 150H80M61 102Q49 91 53 74" stroke="#a1faff" stroke-opacity=".42" stroke-width="2" fill="none"/>
+    <g transform="translate(174 0) scale(-1 1)">
+      <use href="#half" y="8" fill="#250779"/>
+      <use href="#half" fill="url(#right)" stroke="url(#edge)" stroke-width="2"/>
+      <path d="M13 60Q13 52 18 47L44 22Q49 17 55 17H77Q80 17 80 21V52Q51 65 13 60Z" fill="url(#glow)"/>
+      <path d="M79 52V21Q79 18 76 18H55Q49 18 45 22" stroke="#dbfbff" stroke-width="2" fill="none"/>
+    </g>
+  </g>
+  <g filter="url(#shadow)" stroke-linejoin="round">
+    <use href="#key" y="5" fill="#ae3610" stroke="#ae3610" stroke-width="3"/>
+    <use href="#key" fill="url(#gold)" stroke="url(#edge)" stroke-width="2.5"/>
+    <path d="M98 162 125 135M124 117Q126 98 144 94" fill="none" stroke="#fff8b9" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+</svg>
