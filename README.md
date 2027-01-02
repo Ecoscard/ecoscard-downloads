@@ -1,31 +1,30 @@
-<a href="https://ecoscard.github.io/ecoscard-hub-web/"><img src="assets/produtos/ecoscard.svg" width="276" alt="Ecoscard"></a>
+<img src="assets/produtos/ecoscard.svg" width="298" alt="Ecoscard">
 
 # Downloads oficiais Ecoscard
 
-[**Abrir hub.ecoscard**](https://ecoscard.github.io/ecoscard-hub-web/) · [Aplicações](#aplicações-disponíveis) · [Treinamentos](#treinamento) · [Como instalar](#como-instalar)
+[**Abrir a Central de downloads ↗**](https://ecoscard.github.io/ecoscard-downloads/) · [Central de treinamento ↗](https://ecoscard.github.io/ecoscard-downloads/treinamento.html)
 
-Pacotes compilados para clientes e ambientes autorizados. Selecione um produto para acessar o ZIP, conferir o SHA-256 e consultar as instruções de instalação. As versões anteriores estão em [Releases](../../releases).
+Escolha um produto para baixar o pacote, conferir o SHA-256 e consultar as instruções de instalação.
+
+## Aplicações para Windows x64
+
+<p align="center">
+  <a href="https://ecoscard.github.io/ecoscard-downloads/#dashboard-p11"><img src="assets/cards/dashboard-p11.png" width="400" alt="Dashboard P11 · Versão 20.27.1.2 · Windows x64"></a>
+  <a href="https://ecoscard.github.io/ecoscard-downloads/#dataprep-multos"><img src="assets/cards/dataprep-multos.png" width="400" alt="DataPrep MULTOS · Versão 20.26.11.24 · Windows x64"></a>
+  <a href="https://ecoscard.github.io/ecoscard-downloads/#hsm-gateway"><img src="assets/cards/hsm-gateway.png" width="400" alt="HSM Gateway · Versão 20.26.11.21 · Windows x64"></a>
+  <a href="https://ecoscard.github.io/ecoscard-downloads/#tke-p11"><img src="assets/cards/tke-p11.png" width="400" alt="TKE P11 · Versão 20.26.12.2 · Windows x64"></a>
+  <a href="https://ecoscard.github.io/ecoscard-downloads/#dataprep-batch"><img src="assets/cards/dataprep-batch.png" width="400" alt="DataPrep Batch · Versão 20.26.12.3 · Windows x64"></a>
+  <a href="https://ecoscard.github.io/ecoscard-downloads/#cardanalyzer-emv"><img src="assets/cards/cardanalyzer-emv.png" width="400" alt="CardAnalyzer EMV · Versão 20.26.11.20 · Windows x64"></a>
+  <a href="https://ecoscard.github.io/ecoscard-downloads/#dataprep-client"><img src="assets/cards/dataprep-client.png" width="400" alt="DataPrep Client · Versão 20.26.11.21-r2 · Windows x64"></a>
+  <a href="https://ecoscard.github.io/ecoscard-downloads/#dataprep-editor"><img src="assets/cards/dataprep-editor.png" width="400" alt="DataPrep Editor · Versão 20.26.11.19-r5 · Windows x64"></a>
+</p>
+
+<details>
+<summary><strong>Instalação, versões e links diretos</strong></summary>
 
 ## Aplicações disponíveis
 
-<table>
-  <tr>
-    <td align="center" width="400"><a href="#ecoscard-dashboard-p11"><img src="assets/produtos/cryptoserver-p11.png" width="54" height="54" alt=""><br><strong>Dashboard P11</strong></a></td>
-    <td align="center" width="400"><a href="#ecoscard-dataprep-multos-privatesmart-config"><img src="assets/produtos/dataprep-multos.svg" width="54" height="54" alt=""><br><strong>DataPrep MULTOS</strong></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="400"><a href="#ecoscard-tke-p11"><img src="assets/produtos/tke-p11.svg" width="54" height="54" alt=""><br><strong>TKE P11</strong></a></td>
-    <td align="center" width="400"><a href="#ecoscard-dataprep-batch-worker"><img src="assets/produtos/dataprep-batch.svg" width="54" height="54" alt=""><br><strong>DataPrep Batch</strong></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="400"><a href="#ecoscard-hsm-gateway-worker"><img src="assets/produtos/hsm-gateway.svg" width="54" height="54" alt=""><br><strong>HSM Gateway</strong></a></td>
-    <td align="center" width="400"><a href="#ecoscard-dataprep-client"><img src="assets/produtos/dataprep-client.svg" width="54" height="54" alt=""><br><strong>DataPrep Client</strong></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="400"><a href="#ecoscard-cardanalyzer-emv"><img src="assets/produtos/cardanalyzer-emv.svg" width="54" height="54" alt=""><br><strong>CardAnalyzer EMV</strong></a></td>
-    <td align="center" width="400"><a href="#ecoscard-dataprep-configeditor"><img src="assets/produtos/dataprep-editor.svg" width="54" height="54" alt=""><br><strong>DataPrep Editor</strong></a></td>
-  </tr>
-</table>
+Pacotes para clientes e ambientes autorizados. As versões anteriores estão em [Releases](../../releases).
 
 <!-- BEGIN ecoscard-dashboard-p11-web -->
 ### Ecoscard Dashboard P11
@@ -171,11 +170,7 @@ Manuais e vídeos do Ecos Cloud vHSM Dashboard, edição **20.27.1.1**. As aulas
 
 ### Key Lifecycle P11
 
-<a href="https://ecoscard.github.io/ecoscard-hub-web/#key-lifecycle-p11"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/cryptoserver-p11.png" alt="Abrir treinamento de Key Lifecycle P11 no hub"></a>
-
 Conduza a cerimônia local, insira a chave em outro HSM e confira o resultado em cada destino.
-
-[**Abrir treinamento no hub ↗**](https://ecoscard.github.io/ecoscard-hub-web/#key-lifecycle-p11)
 
 - [Manual de referência (PDF, 42 páginas)](../../releases/download/ecoscard-rcl-keylifecycle-p11-treinamento-20.27.1.1/ecoscard-rcl-keylifecycle-p11-manual-20.27.1.1.pdf)
 - [Vídeo de treinamento (MP4, 12 min 38 s)](../../releases/download/ecoscard-rcl-keylifecycle-p11-treinamento-20.27.1.1/ecoscard-rcl-keylifecycle-p11-treinamento-20.27.1.1.mp4)
@@ -184,11 +179,7 @@ Conduza a cerimônia local, insira a chave em outro HSM e confira o resultado em
 
 ### Key Lifecycle KMIP
 
-<a href="https://ecoscard.github.io/ecoscard-hub-web/#key-lifecycle-kmip"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/key-lifecycle-kmip.png" alt="Abrir treinamento de Key Lifecycle KMIP no hub"></a>
-
 Conduza cerimônias virtuais e confira o UID da chave antes de exportar pelo vHSM.
-
-[**Abrir treinamento no hub ↗**](https://ecoscard.github.io/ecoscard-hub-web/#key-lifecycle-kmip)
 
 - [Manual de referência (PDF, 73 páginas)](../../releases/download/ecoscard-rcl-keylifecycle-kmip-treinamento-20.27.1.1/ecoscard-rcl-keylifecycle-kmip-manual-20.27.1.1.pdf)
 - [Vídeo de treinamento (MP4, 13 min 44 s)](../../releases/download/ecoscard-rcl-keylifecycle-kmip-treinamento-20.27.1.1/ecoscard-rcl-keylifecycle-kmip-treinamento-20.27.1.1.mp4)
@@ -197,11 +188,7 @@ Conduza cerimônias virtuais e confira o UID da chave antes de exportar pelo vHS
 
 ### Ecos Company
 
-<a href="https://ecoscard.github.io/ecoscard-hub-web/#ecos-company"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/ecos-company.png" alt="Abrir treinamento de Ecos Company no hub"></a>
-
 Encontre usuários e provedores por nome e diferencie o bloqueio por tentativas da situação cadastral.
-
-[**Abrir treinamento no hub ↗**](https://ecoscard.github.io/ecoscard-hub-web/#ecos-company)
 
 - [Manual de referência (PDF, 58 páginas)](../../releases/download/ecoscard-rcl-company-treinamento-20.27.1.1/ecoscard-rcl-company-manual-20.27.1.1.pdf)
 - [Vídeo de treinamento (MP4, 14 min 21 s)](../../releases/download/ecoscard-rcl-company-treinamento-20.27.1.1/ecoscard-rcl-company-treinamento-20.27.1.1.mp4)
@@ -210,11 +197,7 @@ Encontre usuários e provedores por nome e diferencie o bloqueio por tentativas 
 
 ### DataPrep
 
-<a href="https://ecoscard.github.io/ecoscard-hub-web/#dataprep"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/dataprep.png" alt="Abrir treinamento de DataPrep no hub"></a>
-
 Revise templates e DGIs, confira certificados EMV e verifique os vínculos de projetos Batch.
-
-[**Abrir treinamento no hub ↗**](https://ecoscard.github.io/ecoscard-hub-web/#dataprep)
 
 - [Manual de referência (PDF, 240 páginas)](../../releases/download/ecoscard-rcl-dataprep-treinamento-20.27.1.1/ecoscard-rcl-dataprep-manual-20.27.1.1.pdf)
 - [Vídeo de treinamento (MP4, 36 min 04 s)](../../releases/download/ecoscard-rcl-dataprep-treinamento-20.27.1.1/ecoscard-rcl-dataprep-treinamento-20.27.1.1.mp4)
@@ -223,11 +206,7 @@ Revise templates e DGIs, confira certificados EMV e verifique os vínculos de pr
 
 ### Audit
 
-<a href="https://ecoscard.github.io/ecoscard-hub-web/#audit"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/audit.png" alt="Abrir treinamento de Audit no hub"></a>
-
 Filtre os eventos por usuário e período, inclua o último dia e exporte o relatório com 2FA.
-
-[**Abrir treinamento no hub ↗**](https://ecoscard.github.io/ecoscard-hub-web/#audit)
 
 - [Manual de referência (PDF, 16 páginas)](../../releases/download/ecoscard-rcl-audit-treinamento-20.27.1.1/ecoscard-rcl-audit-manual-20.27.1.1.pdf)
 - [Vídeo de treinamento (MP4, 4 min 45 s)](../../releases/download/ecoscard-rcl-audit-treinamento-20.27.1.1/ecoscard-rcl-audit-treinamento-20.27.1.1.mp4)
@@ -236,11 +215,7 @@ Filtre os eventos por usuário e período, inclua o último dia e exporte o rela
 
 ### PIX e SPB P11
 
-<a href="https://ecoscard.github.io/ecoscard-hub-web/#pix-e-spb-p11"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/pix-e-spb-p11.png" alt="Abrir treinamento de PIX e SPB P11 no hub"></a>
-
 Confira o inventário no vHSM, importe DER ou PFX no PIX e acompanhe a troca de certificados.
-
-[**Abrir treinamento no hub ↗**](https://ecoscard.github.io/ecoscard-hub-web/#pix-e-spb-p11)
 
 - [Manual de referência (PDF, 34 páginas)](../../releases/download/ecoscard-rcl-pixspb-p11-treinamento-20.27.1.1/ecoscard-rcl-pixspb-p11-manual-20.27.1.1.pdf)
 - [Vídeo de treinamento (MP4, 9 min 52 s)](../../releases/download/ecoscard-rcl-pixspb-p11-treinamento-20.27.1.1/ecoscard-rcl-pixspb-p11-treinamento-20.27.1.1.mp4)
@@ -249,11 +224,7 @@ Confira o inventário no vHSM, importe DER ou PFX no PIX e acompanhe a troca de 
 
 ### PIX e SPB KMIP
 
-<a href="https://ecoscard.github.io/ecoscard-hub-web/#pix-e-spb-kmip"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/pix-e-spb-kmip.png" alt="Abrir treinamento de PIX e SPB KMIP no hub"></a>
-
 Importe o PFX, acompanhe a validade e registre a troca de certificados PIX e SPB.
-
-[**Abrir treinamento no hub ↗**](https://ecoscard.github.io/ecoscard-hub-web/#pix-e-spb-kmip)
 
 - [Manual de referência (PDF, 35 páginas)](../../releases/download/ecoscard-rcl-pixspb-kmip-treinamento-20.27.1.1/ecoscard-rcl-pixspb-kmip-manual-20.27.1.1.pdf)
 - [Vídeo de treinamento (MP4, 10 min 11 s)](../../releases/download/ecoscard-rcl-pixspb-kmip-treinamento-20.27.1.1/ecoscard-rcl-pixspb-kmip-treinamento-20.27.1.1.mp4)
@@ -279,3 +250,5 @@ As versões seguem a data do build no formato `YY.YY.M.D`: `20.26.11.19` corresp
 ## Suporte
 
 Fale com o suporte Ecoscard informando a aplicação, a versão e o SHA-256 do pacote utilizado.
+
+</details>
