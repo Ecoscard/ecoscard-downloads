@@ -118,6 +118,19 @@ Terminal Key Entry: cerimônia de chaves, importação e exportação por chave 
 <!-- BEGIN treinamento -->
 Manuais e vídeos do Ecos Cloud vHSM Dashboard, edição **20.27.1.1**. As aulas têm legendas em português e usam dados fictícios, sem narração. Pratique em homologação. Na capa de cada manual, selecione um tema para ir ao procedimento revisado.
 
+### Key Lifecycle P11
+
+<a href="https://ecoscard.github.io/ecoscard-hub-web/#key-lifecycle-p11"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/cryptoserver-p11.png" alt="Abrir treinamento de Key Lifecycle P11 no hub"></a>
+
+Conduza a cerimônia local, insira a chave em outro HSM e confira o resultado em cada destino.
+
+[**Abrir treinamento no hub ↗**](https://ecoscard.github.io/ecoscard-hub-web/#key-lifecycle-p11)
+
+- [Manual de referência (PDF, 42 páginas)](../../releases/download/ecoscard-rcl-keylifecycle-p11-treinamento-20.27.1.1/ecoscard-rcl-keylifecycle-p11-manual-20.27.1.1.pdf)
+- [Vídeo de treinamento (MP4, 12 min 38 s)](../../releases/download/ecoscard-rcl-keylifecycle-p11-treinamento-20.27.1.1/ecoscard-rcl-keylifecycle-p11-treinamento-20.27.1.1.mp4)
+- [Legendas (SRT)](../../releases/download/ecoscard-rcl-keylifecycle-p11-treinamento-20.27.1.1/ecoscard-rcl-keylifecycle-p11-treinamento-20.27.1.1.srt)
+- [Release 20.27.1.1 com os SHA-256](../../releases/tag/ecoscard-rcl-keylifecycle-p11-treinamento-20.27.1.1)
+
 ### Key Lifecycle KMIP
 
 <a href="https://ecoscard.github.io/ecoscard-hub-web/#key-lifecycle-kmip"><img align="right" width="80" src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/key-lifecycle-kmip.png" alt="Abrir treinamento de Key Lifecycle KMIP no hub"></a>
