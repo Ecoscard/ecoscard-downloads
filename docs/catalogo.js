@@ -11,9 +11,13 @@ const produtos = [
     marca: "cryptoserver-p11",
     cor: "violeta",
     resumo: "Execute o Dashboard P11, o Ecoscard Login e o CryptoServer P11 no mesmo ambiente local.",
-    instalacao: "Extraia o ZIP, abra Iniciar.bat e defina as senhas e o PIN no primeiro acesso. Para usar um HSM externo, consulte o LEIA-ME.html do pacote.",
-    termos: "portal LocalDB SoftHSM2 PKCS#11",
+    instalacao: "No Windows atualizado, extraia o ZIP e abra Iniciar.bat. Conclua os assistentes do Visual C++ x64 e do LocalDB se aparecerem. Crie as senhas e o PIN. Para usar um HSM externo, consulte o LEIA-ME.html do pacote.",
+    termos: "portal LocalDB SoftHSM2 PKCS#11 Visual C++ SQLWriter",
     versoes: [
+      { versao: "20.27.1.2-r1", arquivos: [
+        ["ecoscard-dashboard-p11-web-20.27.1.2-r1-win-x64.zip", 308025015, "b00e7052415a16dbbb6c19a7c584e5201694da9f63a85cdefa59eea819380899"],
+        ["ecoscard-dashboard-p11-web-20.27.1.2-r1-win-x64.zip.sha256", 119, "d0a43f4f6422df8f5644ec9853da90ee3fc3d5af34fc7f5ad9e05af4822cbb9a"]
+      ] },
       { versao: "20.27.1.2", arquivos: [
         ["ecoscard-dashboard-p11-web-20.27.1.2-win-x64.zip", 289405779, "69246ce547891ad286dc2b9117382dd2fe520a62fea4a9ed5260d18005114b4a"],
         ["ecoscard-dashboard-p11-web-20.27.1.2-win-x64.zip.sha256", 116, "fd6b987dfca66d61bc497f9fb04797d495a788d095744c1784327eee660e6b6d"]

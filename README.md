@@ -9,7 +9,7 @@ Escolha um produto para baixar o pacote, conferir o SHA-256 e consultar as instr
 ## Aplicações para Windows x64
 
 <p align="center">
-  <a href="https://ecoscard.github.io/ecoscard-downloads/#dashboard-p11"><img src="assets/cards/dashboard-p11.png" width="400" alt="Dashboard P11 · Versão 20.27.1.2 · Windows x64"></a>
+  <a href="https://ecoscard.github.io/ecoscard-downloads/#dashboard-p11"><img src="assets/cards/dashboard-p11.png" width="400" alt="Dashboard P11 · Versão 20.27.1.2-r1 · Windows x64"></a>
   <a href="https://ecoscard.github.io/ecoscard-downloads/#dataprep-multos"><img src="assets/cards/dataprep-multos.png" width="400" alt="DataPrep MULTOS · Versão 20.26.11.24 · Windows x64"></a>
   <a href="https://ecoscard.github.io/ecoscard-downloads/#hsm-gateway"><img src="assets/cards/hsm-gateway.png" width="400" alt="HSM Gateway · Versão 20.26.11.21 · Windows x64"></a>
   <a href="https://ecoscard.github.io/ecoscard-downloads/#tke-p11"><img src="assets/cards/tke-p11.png" width="400" alt="TKE P11 · Versão 20.26.12.2 · Windows x64"></a>
