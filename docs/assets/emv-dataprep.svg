@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img">
+<title>EMV DataPrep</title>
+<defs>
+<linearGradient id="rim" x1="0" y1="0" x2="0.45" y2="1">
+<stop offset="0.0%" stop-color="#ffffffee"/>
+<stop offset="33.3%" stop-color="#ffffff77"/>
+<stop offset="66.7%" stop-color="#ffffff22"/>
+<stop offset="100.0%" stop-color="#ffffff77"/>
+</linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0.85">
+<stop offset="0.0%" stop-color="#ffffffa8"/>
+<stop offset="50.0%" stop-color="#ffffff0a"/>
+<stop offset="100.0%" stop-color="#ffffff40"/>
+</linearGradient>
+<linearGradient id="metal" x1="0" y1="0.3" x2="0.7" y2="1">
+<stop offset="0.0%" stop-color="#ffcd57"/>
+<stop offset="33.3%" stop-color="#fff5ae"/>
+<stop offset="66.7%" stop-color="#ffbe40"/>
+<stop offset="100.0%" stop-color="#e99110"/>
+</linearGradient>
+<filter id="depth" x="-50%" y="-50%" width="200%" height="210%" color-interpolation-filters="sRGB">
+<feDropShadow dx="1" dy="4" stdDeviation="3.7" flood-color="#060938" flood-opacity=".32"/>
+</filter>
+<linearGradient id="front" x1="0.18" y1="0.02" x2="0.9" y2="1">
+<stop offset="0.0%" stop-color="#b6fbff"/>
+<stop offset="25.0%" stop-color="#37e7ff"/>
+<stop offset="50.0%" stop-color="#009ceb"/>
+<stop offset="75.0%" stop-color="#0351e0"/>
+<stop offset="100.0%" stop-color="#1c24b5"/>
+</linearGradient>
+<linearGradient id="back" x1="0" y1="0.15" x2="1" y2="1">
+<stop offset="0.0%" stop-color="#9d91ff"/>
+<stop offset="33.3%" stop-color="#6b58ff"/>
+<stop offset="66.7%" stop-color="#3312be"/>
+<stop offset="100.0%" stop-color="#751bf2"/>
+</linearGradient>
+<linearGradient id="mid" x1="0" y1="0.25" x2="1" y2="0.85">
+<stop offset="0.0%" stop-color="#91f7ff"/>
+<stop offset="33.3%" stop-color="#178eff"/>
+<stop offset="66.7%" stop-color="#2345f3"/>
+<stop offset="100.0%" stop-color="#443bfc"/>
+</linearGradient>
+</defs>
+<style>@media(max-width:47px){.detail{display:none}g{filter:none}}</style>
+<g filter="url(#depth)">
+<g transform="translate(96 118) rotate(6) translate(-67 -44)" >
+<rect x="0" y="3" width="134" height="88" rx="16" fill="#20105e" />
+<rect x="0" y="0" width="134" height="88" rx="16" fill="url(#back)" stroke="url(#rim)" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+</g>
+<g filter="url(#depth)">
+<g transform="translate(96 96) rotate(-4) translate(-67 -44)" >
+<rect x="0" y="3" width="134" height="88" rx="16" fill="#20105e" />
+<rect x="0" y="0" width="134" height="88" rx="16" fill="url(#mid)" stroke="url(#rim)" stroke-width="1.6" stroke-linejoin="round"/>
+</g>
+</g>
+<g filter="url(#depth)">
+<g transform="translate(92 70) rotate(-16) translate(-66 -43.5)" >
+<rect x="0" y="3" width="132" height="87" rx="14" fill="#141563" />
+<rect x="0" y="0" width="132" height="87" rx="14" fill="url(#front)" stroke="url(#rim)" stroke-width="1.6" stroke-linejoin="round"/>
+<g class="detail">
+<path d="M1 12Q3 1 15 1H113L51 86H15Q1 86 1 72Z" fill="url(#shine)" />
+</g>
+<g transform="translate(15 25) scale(0.8)" >
+<rect x="0" y="0" width="38" height="29" rx="6" fill="url(#metal)" stroke="url(#rim)" stroke-width="1.6" stroke-linejoin="round"/>
+<g class="detail">
+<path d="M0 9H9L13 5V0 M0 20H9L13 24V29 M25 0V5L29 9H38 M25 29V24L29 20H38 M13 5H25M9 9V20M13 24H25M29 9V20M20 5V24" fill="none" stroke="#9a5407" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+</g>
+</g>
+<g class="detail">
+<path d="M103 21Q110 27 103 34 M110 17Q121 27 110 38 M117 13Q132 27 117 42" fill="none" stroke="#efffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="15" y="64" width="43" height="5" rx="2.5" fill="#e1ffff" opacity="0.9"/>
+<rect x="65" y="64" width="19" height="5" rx="2.5" fill="#e1ffff" opacity="0.55"/>
+</g>
+</g>
+</g>
+</svg>

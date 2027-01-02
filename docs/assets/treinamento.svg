@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 228" fill="none">
+  <title>Treinamento</title>
+  <defs>
+    <linearGradient id="vidro" x1=".4" x2=".6" y2="1">
+      <stop stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#cfdaff" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="lilas" x2=".5" y2="1">
+      <stop stop-color="#865bff" stop-opacity=".03"/><stop offset="1" stop-color="#8c55ed" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="azul" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".62"/><stop offset="1" stop-color="#3485f9" stop-opacity=".24"/>
+    </linearGradient>
+    <linearGradient id="aba" x1=".07" x2=".94" y1=".2" y2=".66">
+      <stop stop-color="#5a8fff"/><stop offset=".23" stop-color="#4854f7"/>
+      <stop offset=".62" stop-color="#4a20c4"/><stop offset="1" stop-color="#36128b"/>
+    </linearGradient>
+    <linearGradient id="capa" x1=".12" y1=".27" x2=".74" y2=".83">
+      <stop stop-color="#d7caff"/><stop offset=".24" stop-color="#b280ff"/>
+      <stop offset=".67" stop-color="#744dff"/><stop offset="1" stop-color="#4820df"/>
+    </linearGradient>
+    <linearGradient id="ponta" x2=".6" y2="1">
+      <stop stop-color="#fff4a0"/><stop offset=".52" stop-color="#ffb21d"/><stop offset="1" stop-color="#ff7310"/>
+    </linearGradient>
+    <linearGradient id="botao" x1=".14" x2=".75" y2="1">
+      <stop stop-color="#aefffd"/><stop offset=".34" stop-color="#37dcff"/>
+      <stop offset=".7" stop-color="#117bff"/><stop offset="1" stop-color="#2940dd"/>
+    </linearGradient>
+    <linearGradient id="borda" x1=".25" x2=".35" y2="1">
+      <stop stop-color="#fff"/><stop offset=".5" stop-color="#e1e6ff" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#dcdcff" stop-opacity=".24"/>
+    </linearGradient>
+    <filter id="sombra" x="-60%" y="-70%" width="225%" height="260%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="1" dy="6" stdDeviation="4" flood-color="#2915ad" flood-opacity=".22"/>
+      <feDropShadow dx="4" dy="13" stdDeviation="11" flood-color="#384cf5" flood-opacity=".17"/>
+    </filter>
+    <filter id="relevo" x="-60%" y="-50%" width="230%" height="225%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="1" dy="3" stdDeviation="3" flood-color="#201078" flood-opacity=".46"/>
+    </filter>
+    <path id="chapeu" d="M-90-4-9-39Q0-43 9-39L90-4Q99 0 90 5L9 41Q0 45-9 41L-90 5Q-99 0-90-4Z"/>
+    <path id="estrela" d="M0-14C2-4 4-2 14 0 4 2 2 4 0 14-2 4-4 2-14 0-4-2-2-4 0-14"/>
+  </defs>
+  <g transform="skewX(-15)">
+    <rect x="148" y="-116" width="220" height="282" rx="57" fill="url(#lilas)" stroke="url(#borda)"/>
+    <rect x="298" y="55" width="202" height="282" rx="53" fill="url(#azul)" stroke="url(#borda)"/>
+    <rect x="442" y="-155" width="155" height="280" rx="46" fill="url(#vidro)" stroke="url(#borda)"/>
+    <rect x="52" y="108" width="143" height="210" rx="40" fill="url(#vidro)" stroke="url(#borda)"/>
+  </g>
+  <g transform="translate(279 86)" filter="url(#sombra)">
+    <path d="M-61 9V51C-61 85 61 85 61 51V9Z" fill="#201173"/>
+    <path d="M-61 6V48C-61 82 61 82 61 48V6Z" fill="url(#aba)" stroke="url(#borda)" stroke-width="1.4"/>
+    <path d="M-60 5V44C-39 60-18 64 0 60V36Z" fill="#95afff" opacity=".19"/>
+    <use href="#chapeu" y="7" fill="#231684"/>
+    <use href="#chapeu" fill="url(#capa)" stroke="url(#borda)" stroke-width="1.8"/>
+    <path d="M-86-4-9-37Q0-41 9-37L53-18Q2-17-52 20L-87 4Q-95 0-86-4Z" fill="url(#vidro)" opacity=".53"/>
+    <g filter="url(#relevo)">
+      <path d="M0 0-69 11Q-77 13-77 21V47" stroke="#ffcd47" stroke-width="5" stroke-linecap="round"/>
+      <ellipse rx="10" ry="6" fill="url(#ponta)" stroke="#fff1ae"/>
+      <path d="M-84 68-81 48Q-77 43-73 48L-70 68Q-77 73-84 68Z" fill="url(#ponta)" stroke="#ffd267"/>
+      <circle cx="-77" cy="45" r="6.5" fill="url(#ponta)" stroke="#ffea82"/>
+    </g>
+    <g transform="translate(53 56)" filter="url(#relevo)">
+      <circle r="36" cy="5" fill="#2622bf"/>
+      <circle r="36" fill="url(#botao)" stroke="url(#borda)" stroke-width="1.8"/>
+      <path d="M-33-7Q-18-44 15-30Q-20-17-30 12Q-35 2-33-7Z" fill="url(#vidro)" opacity=".58"/>
+      <path d="M-9-14Q-9-18-5-16L17-2Q20 0 17 3L-5 17Q-9 19-9 14Z" fill="white" filter="url(#relevo)"/>
+    </g>
+  </g>
+  <use href="#estrela" transform="translate(165 132) scale(.72)" fill="#fff"/>
+  <use href="#estrela" transform="translate(380 59) scale(.82)" fill="#fff"/>
+  <use href="#estrela" transform="translate(408 76) scale(.46)" fill="#fff"/>
+</svg>

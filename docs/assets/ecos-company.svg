@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img">
+  <title>Ecos Company</title>
+  <defs>
+    <linearGradient id="rim" x2=".35" y2="1">
+      <stop stop-color="#fff"/><stop offset=".48" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#cec5ff" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="group" x2=".8" y2=".9">
+      <stop stop-color="#dda9ff"/><stop offset=".48" stop-color="#8f49f3"/><stop offset="1" stop-color="#391087"/>
+    </linearGradient>
+    <linearGradient id="user" x1=".12" y1=".08" x2=".77" y2="1">
+      <stop stop-color="#8efff6"/><stop offset=".37" stop-color="#1ac8ff"/><stop offset=".69" stop-color="#1967ff"/><stop offset="1" stop-color="#2635cc"/>
+    </linearGradient>
+    <radialGradient id="purple" cx=".29" cy=".15" r=".88">
+      <stop stop-color="#fff3ff"/><stop offset=".34" stop-color="#d496ff"/><stop offset=".78" stop-color="#8f43ec"/><stop offset="1" stop-color="#5d20ad"/>
+    </radialGradient>
+    <radialGradient id="blue" cx=".25" cy=".14" r=".87">
+      <stop stop-color="white"/><stop offset=".26" stop-color="#adffff"/><stop offset=".64" stop-color="#3aceff"/><stop offset="1" stop-color="#234cf2"/>
+    </radialGradient>
+    <filter id="depth" x="-50%" y="-50%" width="210%" height="225%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="1" dy="5" stdDeviation="4" flood-color="#0b1643" flood-opacity=".34"/>
+    </filter>
+    <path id="team" d="M95 82Q95 72 106 72H164Q180 72 180 88V101C180 158 95 162 95 107Z"/>
+    <path id="person" d="M12 118Q12 99 31 99H111Q130 99 130 118V126C130 191 12 191 12 126Z"/>
+  </defs>
+  <g filter="url(#depth)" stroke="url(#rim)" stroke-width="1.8">
+    <use href="#team" y="5" fill="#40139e"/>
+    <use href="#team" fill="url(#group)"/>
+    <circle cx="135" cy="41" r="24" fill="url(#purple)"/>
+  </g>
+  <g filter="url(#depth)" stroke="url(#rim)" stroke-width="1.8">
+    <use href="#person" y="6" fill="#1729ad"/>
+    <use href="#person" fill="url(#user)"/>
+    <path d="M13 124Q11 100 32 100H110Q121 101 125 107Q74 104 29 158Q14 147 13 124" fill="#fff" opacity=".19" stroke="none"/>
+    <circle cx="71" cy="54" r="33" fill="url(#blue)"/>
+  </g>
+</svg>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Central de treinamento | Ecoscard</title>
+  <meta name="description" content="Manuais, aulas em vídeo e legendas em português para os produtos Ecoscard.">
+  <link rel="icon" type="image/png" href="assets/monograma.png">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="cursos.js" defer></script>
+  <script src="downloads.js" defer></script>
+</head>
+<body>
+<div id="central-ecoscard" class="treinamento">
+  <svg class="simbolos" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="direita" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="externo" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="lupa" viewBox="0 0 24 24"><circle cx="13.8" cy="10" r="7.7"/><path d="m8.3 15.5-6 6"/></symbol>
+    <symbol id="fechar" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="manual" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6M8 12h8m-8 5h6"/></symbol>
+    <symbol id="video" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m10 8 6 4-6 4Z"/></symbol>
+    <symbol id="legendas" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M6 12h2m4 0h6M6 16h7m4 0h1"/></symbol>
+    <symbol id="baixar" viewBox="0 0 24 24"><path d="M12 3v13m-6-6 6 6 6-6M4 20h16"/></symbol>
+    <symbol id="copiar" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></symbol>
+    <symbol id="esquerda" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+  </svg>
+  <a class="pular" href="#catalogo">Pular para o catálogo</a>
+  <header class="limite barra">
+    <div class="marca">
+      <img src="assets/ecoscard.png" alt="Ecoscard, 16 anos de segurança em meios de pagamento" width="840" height="156">
+    </div>
+    <nav aria-label="Centrais Ecoscard">
+      <a class="link trocar" href="index.html">Central de downloads <svg class="icone" aria-hidden="true"><use href="#direita"/></svg></a>
+    </nav>
+  </header>
+  <main>
+    <div class="capa">
+      <div class="limite">
+        <div>
+          <h1>Central de treinamento</h1>
+          <p>Acesse os manuais, vídeos e legendas de cada produto.</p>
+        </div>
+        <img src="assets/treinamento.svg" width="560" height="228" alt="">
+      </div>
+    </div>
+    <section class="limite" id="catalogo" aria-labelledby="titulo-catalogo">
+      <div class="ferramentas">
+        <h2 id="titulo-catalogo">Treinamentos por produto <span class="quantidade"></span></h2>
+        <div class="busca" role="search">
+          <svg class="icone" aria-hidden="true"><use href="#lupa"/></svg>
+          <input type="search" aria-label="Buscar treinamentos" placeholder="Buscar produto ou assunto" autocomplete="off">
+          <button type="button" aria-label="Limpar busca" hidden><svg class="icone" aria-hidden="true"><use href="#fechar"/></svg></button>
+        </div>
+      </div>
+      <div role="status" class="sr"></div>
+      <div class="grade"></div>
+      <div class="vazio" hidden>
+        <h2>Nenhum resultado</h2>
+        <p>Tente outro nome ou veja o catálogo completo.</p>
+        <button class="link" type="button">Ver todos os treinamentos <svg class="icone" aria-hidden="true"><use href="#direita"/></svg></button>
+      </div>
+      <noscript><p><a class="link" href="https://github.com/Ecoscard/ecoscard-downloads#treinamento">Ver treinamentos no GitHub <svg class="icone" aria-hidden="true"><use href="#externo"/></svg></a></p></noscript>
+    </section>
+  </main>
+  <footer class="limite rodape">
+    <p>As aulas usam dados fictícios. Pratique em homologação.</p>
+  </footer>
+  <dialog aria-labelledby="titulo-material" aria-describedby="descricao-material">
+    <button type="button" class="fechar" aria-label="Fechar janela" autofocus><svg class="icone" aria-hidden="true"><use href="#fechar"/></svg></button>
+    <div class="dentro">
+      <div class="arte"></div>
+      <div class="conteudo">
+        <h2 id="titulo-material"></h2>
+        <p id="descricao-material"></p>
+        <div class="principal">
+          <div class="arquivos"></div>
+          <button type="button" class="link historico">Ver versões e SHA-256 <svg class="icone" aria-hidden="true"><use href="#direita"/></svg></button>
+        </div>
+        <div class="edicoes" hidden>
+          <button type="button" class="link voltar"><svg class="icone" aria-hidden="true"><use href="#esquerda"/></svg> Voltar aos materiais</button>
+          <label for="versao">Versão</label>
+          <select id="versao"></select>
+          <div class="itens-versao"></div>
+          <a class="link notas" href="https://github.com/Ecoscard/ecoscard-downloads/releases" target="_blank" rel="noopener">Abrir versão no GitHub <svg class="icone" aria-hidden="true"><use href="#externo"/></svg></a>
+        </div>
+        <div role="status" class="aviso"></div>
+      </div>
+    </div>
+  </dialog>
+</div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img">
+<title>HSM Gateway</title>
+<defs>
+<linearGradient id="rim" x1="0" y1="0" x2="0.45" y2="1">
+<stop offset="0.0%" stop-color="#ffffffee"/>
+<stop offset="33.3%" stop-color="#ffffff77"/>
+<stop offset="66.7%" stop-color="#ffffff22"/>
+<stop offset="100.0%" stop-color="#ffffff77"/>
+</linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0.85">
+<stop offset="0.0%" stop-color="#ffffffa8"/>
+<stop offset="50.0%" stop-color="#ffffff0a"/>
+<stop offset="100.0%" stop-color="#ffffff40"/>
+</linearGradient>
+<filter id="depth" x="-50%" y="-50%" width="200%" height="210%" color-interpolation-filters="sRGB">
+<feDropShadow dx="1" dy="4" stdDeviation="3.7" flood-color="#060938" flood-opacity=".32"/>
+</filter>
+<linearGradient id="portal" x1="0.1" y1="0.05" x2="0.9" y2="0.92">
+<stop offset="0.0%" stop-color="#9eebff"/>
+<stop offset="25.0%" stop-color="#529afe"/>
+<stop offset="50.0%" stop-color="#3156d4"/>
+<stop offset="75.0%" stop-color="#131869"/>
+<stop offset="100.0%" stop-color="#100742"/>
+</linearGradient>
+<linearGradient id="hot" x1="0.8" y1="0.2" x2="0.22" y2="0.78">
+<stop offset="0.0%" stop-color="#ffdfaa"/>
+<stop offset="33.3%" stop-color="#ffb157"/>
+<stop offset="66.7%" stop-color="#ff713e"/>
+<stop offset="100.0%" stop-color="#d63942"/>
+</linearGradient>
+<linearGradient id="copper" x1="0" y1="0.38" x2="0.87" y2="0.66">
+<stop offset="0.0%" stop-color="#ffae66"/>
+<stop offset="33.3%" stop-color="#ffe7bd"/>
+<stop offset="66.7%" stop-color="#ff7e2d"/>
+<stop offset="100.0%" stop-color="#b32e3e"/>
+</linearGradient>
+<linearGradient id="violet" x1="0.3" y1="0.1" x2="0.45" y2="0.96">
+<stop offset="0.0%" stop-color="#091761"/>
+<stop offset="50.0%" stop-color="#50299a"/>
+<stop offset="100.0%" stop-color="#448ffd"/>
+</linearGradient>
+</defs>
+<style>@media(max-width:47px){.detail{display:none}g{filter:none}}</style>
+<g filter="url(#depth)">
+<g transform="translate(0 14)" >
+<path d="M17 152V60Q17 54 22 51L89 12Q95 8 102 12L170 50Q176 54 176 60V152Q176 162 168 157L139 139Q133 135 133 130V80L96 59L60 80V130Q60 135 56 138L25 157Q17 162 17 152Z" fill="url(#violet)" />
+</g>
+<path d="M18 148Q18 157 25 157L47 140V82L96 54L146 86V149L168 163Q176 169 176 159V142L155 130V74L96 38L34 71V140Z" fill="url(#hot)" />
+<path d="M17 152V60Q17 54 22 51L89 12Q95 8 102 12L170 50Q176 54 176 60V152Q176 162 168 157L139 139Q133 135 133 130V80L96 59L60 80V130Q60 135 56 138L25 157Q17 162 17 152Z" fill="url(#portal)" stroke="url(#rim)" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M17 132L17 152Q17 162 25 157L56 138Q60 135 60 130V80L96 59L96 40L48 67Q43 70 43 76V116Z" fill="url(#shine)" />
+<path d="M96 59L133 80V130Q133 135 139 139L168 157Q176 161 176 152V130L154 116V71L96 38Z" fill="url(#copper)" stroke="url(#rim)" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M22 51L89 12Q95 8 102 12L170 50Q176 54 176 60L176 80L100 38Q96 36 91 38L17 81V60Q17 54 22 51Z" fill="url(#shine)" />
+<g class="detail">
+<path d="M18 151L18 61Q18 56 24 52L91 13Q96 10 101 13L170 52" fill="none" stroke="#ebfaff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+</g>
+</g>
+</svg>

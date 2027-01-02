@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img">
+  <title>CardAnalyzer EMV</title>
+  <defs>
+    <linearGradient id="card" x1=".15" x2=".56" y2="1">
+      <stop stop-color="#ceb7ff"/><stop offset=".26" stop-color="#9b6cff"/>
+      <stop offset=".61" stop-color="#6642ed"/><stop offset="1" stop-color="#3017b4"/>
+    </linearGradient>
+    <linearGradient id="shine" x1=".08" x2=".85" y2="1">
+      <stop stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="band" x2=".9" y2=".6">
+      <stop stop-color="#9fe7fe"/><stop offset=".3" stop-color="#3641af"/><stop offset="1" stop-color="#160774"/>
+    </linearGradient>
+    <linearGradient id="chip" x1=".1" x2=".8" y2=".91">
+      <stop stop-color="#fffdd7"/><stop offset=".38" stop-color="#ffe576"/><stop offset="1" stop-color="#ff8b26"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".2" y2="1">
+      <stop stop-color="#fff"/><stop offset=".53" stop-color="#fff" stop-opacity=".31"/><stop offset="1" stop-color="#fff" stop-opacity=".62"/>
+    </linearGradient>
+    <linearGradient id="ring" x1=".1" x2=".8" y2="1">
+      <stop stop-color="#b6fff6"/><stop offset=".29" stop-color="#00d6ff"/>
+      <stop offset=".69" stop-color="#1882ff"/><stop offset="1" stop-color="#143acf"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".25" y1=".1" x2=".58" y2=".93">
+      <stop stop-color="#fff"/><stop offset=".57" stop-color="#bcf5ff"/><stop offset="1" stop-color="#62c2ff"/>
+    </linearGradient>
+    <filter id="depth" x="-50%" y="-55%" width="222%" height="230%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="1" dy="4" stdDeviation="3.6" flood-color="#1c064b" flood-opacity=".38"/>
+    </filter>
+    <rect id="face" x="13" y="29" width="154" height="105" rx="17"/>
+  </defs>
+  <g filter="url(#depth)" transform="rotate(-9 90 82)">
+    <use href="#face" y="6" fill="#281388"/>
+    <use href="#face" fill="url(#card)" stroke="url(#rim)" stroke-width="1.8"/>
+    <path d="M13 48H167V68H13Z" fill="url(#band)"/>
+    <path d="M14 46Q14 30 31 30H123L42 133H31Q14 133 14 116Z" fill="url(#shine)" opacity=".48"/>
+    <rect x="30" y="81" width="36" height="27" rx="5" fill="url(#chip)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M31 90H38L43 86V81M31 99H38L43 103V108M65 90H58L53 86V81M65 99H58L53 103V108M43 86H53M43 103H53M38 90V99M58 90V99" fill="none" stroke="#b55f03" stroke-opacity=".58" stroke-width="1.3"/>
+    <path d="M32 119H69" stroke="#dcfaff" stroke-width="4.6" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#depth)">
+    <path d="M139 137 172 170" stroke="#221582" stroke-width="23" stroke-linecap="round"/>
+    <path d="M139 133 172 166" stroke="url(#ring)" stroke-width="22" stroke-linecap="round"/>
+    <circle cx="117" cy="113" r="43" fill="#241087"/>
+    <circle cx="117" cy="108" r="43" fill="url(#ring)" stroke="url(#rim)" stroke-width="2"/>
+    <circle cx="117" cy="108" r="31" fill="#1074ce"/>
+    <circle cx="117" cy="110" r="30" fill="url(#glass)" stroke="url(#rim)" stroke-width="1.8"/>
+    <path d="M96 107Q98 94 112 90" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M89 118Q114 129 144 104Q144 123 128 133Q103 144 89 118Z" fill="#288afa" opacity=".2"/>
+  </g>
+</svg>

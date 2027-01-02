@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img">
+  <title>Audit</title>
+  <defs>
+    <linearGradient id="rim" x2=".3" y2="1">
+      <stop stop-color="#fff"/><stop offset=".48" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="paper" x1=".16" y1="0" x2=".85" y2="1">
+      <stop stop-color="#ffffd8"/><stop offset=".32" stop-color="#ffca5b"/><stop offset=".68" stop-color="#ff9130"/><stop offset="1" stop-color="#ec441d"/>
+    </linearGradient>
+    <linearGradient id="fold" x1=".8" y1=".1" x2=".2" y2=".94">
+      <stop stop-color="#fffcf7"/><stop offset=".45" stop-color="#ffc458"/><stop offset="1" stop-color="#ff7912"/>
+    </linearGradient>
+    <linearGradient id="ring" x2=".8" y2="1">
+      <stop stop-color="#92f4ff"/><stop offset=".33" stop-color="#4596ff"/><stop offset=".73" stop-color="#3745dd"/><stop offset="1" stop-color="#291387"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2=".76" y2=".9">
+      <stop stop-color="#fff"/><stop offset=".58" stop-color="#d1faff" stop-opacity=".87"/><stop offset="1" stop-color="#6fbafc"/>
+    </linearGradient>
+    <filter id="depth" x="-60%" y="-60%" width="230%" height="230%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="1" dy="4" stdDeviation="3.5" flood-color="#280b42" flood-opacity=".36"/>
+    </filter>
+    <path id="sheet" d="M16 35Q16 14 37 14H98L142 58V135Q142 156 121 156H37Q16 156 16 135Z"/>
+  </defs>
+  <g filter="url(#depth)" transform="rotate(-7 84 85)" stroke="url(#rim)" stroke-width="1.8">
+    <use href="#sheet" fill="#c3371d" y="6"/>
+    <use href="#sheet" fill="url(#paper)"/>
+    <path d="M98 14L142 58H114Q98 58 98 42Z" fill="url(#fold)" filter="url(#depth)"/>
+    <path d="M38 59H75M38 81H94M38 103H68" fill="none" stroke="#a2340a" stroke-opacity=".83" stroke-width="7" stroke-linecap="round"/>
+    <path d="M17 35Q18 15 37 15H97L17 120Z" fill="#fff" opacity=".19" stroke="none"/>
+  </g>
+  <g filter="url(#depth)">
+    <path d="M140 134L171 166" stroke="#29128f" stroke-width="23" stroke-linecap="round"/>
+    <path d="M140 131L171 162" stroke="url(#ring)" stroke-width="22" stroke-linecap="round"/>
+    <circle cx="117" cy="110" r="42" fill="#271286"/>
+    <circle cx="117" cy="106" r="42" fill="url(#ring)" stroke="url(#rim)" stroke-width="2"/>
+    <circle cx="117" cy="106" r="30" fill="url(#glass)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M97 101Q101 88 115 86" stroke="white" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
